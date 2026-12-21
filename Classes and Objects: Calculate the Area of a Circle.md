@@ -11,9 +11,13 @@ To write a Python program that calculates the **area of a circle** based on the 
 4. **Execute the program**: Create an object of the class and call the method with the radius value.
 
 ## 🧾 Program
-
-Add code here
+```
+area = math.pi * radius * radius
+return area
+```
 
 ## Output
+<img width="848" height="227" alt="Screenshot 2026-12-21 090000" src="https://github.com/user-attachments/assets/71106de5-c6bb-4a05-8cdc-74c9a01a004f" />
 
 ## Result
+Thus the Python program that calculates the area of a circle based on the radius provided by the user is executed successfully.
